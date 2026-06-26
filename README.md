@@ -143,3 +143,11 @@ reports/report.html
 - Allure Reports
 - Data Driven Testing using Excel
 - CI/CD Pipeline
+
+## 📊 Test Execution Report
+
+The framework generates an HTML report after every test execution.
+
+### Sample Report
+
+![Test Report](assets/test-report.png)
